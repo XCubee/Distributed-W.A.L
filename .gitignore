@@ -1,0 +1,9 @@
+target/
+*.class
+*.log
+data-leader/
+data-follower/
+*.iml
+.idea/
+.vscode/
+*.DS_Store
